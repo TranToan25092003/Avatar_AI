@@ -1,0 +1,220 @@
+{
+  "timestamp": "2026-01-14T17:22:43.650920",
+  "total_tests": 10,
+  "correct": 9,
+  "accuracy": 90.0,
+  "intent_accuracy": 90.0,
+  "context_accuracy": 100.0,
+  "results": [
+    {
+      "test_case": {
+        "description": "Follow-up hỏi về hồ sơ sau khi AI trả lời về CCCD",
+        "chat_history": [
+          "content='Làm CCCD cần giấy tờ gì?' additional_kwargs={} response_metadata={}",
+          "content='Để làm CCCD, bạn cần mang hồ sơ đến UBND phường và điền đơn đăng ký.' additional_kwargs={} response_metadata={}"
+        ],
+        "question": "Hồ sơ gồm những gì?",
+        "expected_intent": "QUERY",
+        "expected_keywords": [
+          "CCCD",
+          "hồ sơ"
+        ]
+      },
+      "predicted_intent": "QUERY",
+      "refined_query": "hồ sơ làm CCCD gồm những gì?",
+      "user_response": "Hồ sơ làm CCCD bao gồm: Sổ hộ khẩu, CMND/CCCD cũ (nếu có).",
+      "reasoning": "Resolved pronoun 'hồ sơ' based on previous turn's topic: CCCD.",
+      "intent_correct": true,
+      "context_correct": true,
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "description": "Follow-up hỏi về lệ phí sau khi AI nói về thủ tục kết hôn",
+        "chat_history": [
+          "content='Thủ tục đăng ký kết hôn như thế nào?' additional_kwargs={} response_metadata={}",
+          "content='Bạn cần mang giấy tờ đến UBND phường, điền đơn và nộp lệ phí.' additional_kwargs={} response_metadata={}"
+        ],
+        "question": "Lệ phí bao nhiêu?",
+        "expected_intent": "QUERY",
+        "expected_keywords": [
+          "kết hôn",
+          "lệ phí"
+        ]
+      },
+      "predicted_intent": "QUERY",
+      "refined_query": "lệ phí đăng ký kết hôn là bao nhiêu?",
+      "user_response": "Lệ phí đăng ký kết hôn là 30.000VND.",
+      "reasoning": "Follow-up question about fees, resolving from previous turn's topic of marriage registration.",
+      "intent_correct": true,
+      "context_correct": true,
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "description": "Follow-up hỏi địa điểm sau khi AI nói về thủ tục",
+        "chat_history": [
+          "content='Tôi muốn đăng ký tạm trú' additional_kwargs={} response_metadata={}",
+          "content='Bạn cần đến UBND phường nơi bạn tạm trú để đăng ký.' additional_kwargs={} response_metadata={}"
+        ],
+        "question": "Ở đâu?",
+        "expected_intent": "QUERY",
+        "expected_keywords": [
+          "tạm trú"
+        ]
+      },
+      "predicted_intent": "QUERY",
+      "refined_query": "địa điểm đăng ký tạm trú",
+      "user_response": "Bạn cần đến UBND phường nơi bạn tạm trú để đăng ký.",
+      "reasoning": "User is asking for the location of temporary residence registration, referencing the previous turn.",
+      "intent_correct": true,
+      "context_correct": true,
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "description": "Follow-up hỏi thời gian xử lý",
+        "chat_history": [
+          "content='Làm hộ chiếu cần giấy tờ gì?' additional_kwargs={} response_metadata={}",
+          "content='Bạn cần CMND, ảnh 4x6, và đơn đăng ký. Nộp hồ sơ tại Công an quận.' additional_kwargs={} response_metadata={}"
+        ],
+        "question": "Mất bao lâu?",
+        "expected_intent": "QUERY",
+        "expected_keywords": [
+          "hộ chiếu"
+        ]
+      },
+      "predicted_intent": "QUERY",
+      "refined_query": "Làm hộ chiếu mất bao lâu?",
+      "user_response": "Thời gian làm hộ chiếu thường là 8-14 ngày làm việc.",
+      "reasoning": "Resolved pronoun 'it' to 'passport' from the previous turn.",
+      "intent_correct": true,
+      "context_correct": true,
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "description": "Follow-up hỏi chi tiết về 1 loại giấy tờ",
+        "chat_history": [
+          "content='Đăng ký kết hôn cần gì?' additional_kwargs={} response_metadata={}",
+          "content='Cần CMND, hộ khẩu, giấy khám sức khỏe, và 4 ảnh 3x4.' additional_kwargs={} response_metadata={}"
+        ],
+        "question": "Giấy khám sức khỏe lấy ở đâu?",
+        "expected_intent": "QUERY",
+        "expected_keywords": [
+          "kết hôn"
+        ]
+      },
+      "predicted_intent": "QUERY",
+      "refined_query": "giấy khám sức khỏe đăng ký kết hôn lấy ở đâu?",
+      "user_response": "Bạn có thể lấy giấy khám sức khỏe tại các bệnh viện hoặc trung tâm y tế cấp quận/huyện trở lên.",
+      "reasoning": "User is asking for more details about where to get a health certificate, a topic mentioned in the previous turn about marriage registration requirements.",
+      "intent_correct": true,
+      "context_correct": true,
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "description": "Hỏi lại để làm rõ",
+        "chat_history": [
+          "content='Làm CCCD' additional_kwargs={} response_metadata={}",
+          "content='Bạn muốn biết thông tin gì về làm CCCD? Giấy tờ, lệ phí, hay thời gian?' additional_kwargs={} response_metadata={}"
+        ],
+        "question": "Giấy tờ",
+        "expected_intent": "QUERY",
+        "expected_keywords": [
+          "CCCD"
+        ]
+      },
+      "predicted_intent": "QUERY",
+      "refined_query": "giấy tờ cần thiết để làm CCCD",
+      "user_response": "Để làm CCCD, bạn cần các giấy tờ sau: Sổ hộ khẩu, Chứng minh nhân dân hoặc thẻ căn cước công dân cũ (nếu có).",
+      "reasoning": "User is asking about the required documents for CCCD, which was the topic in the previous turn.",
+      "intent_correct": true,
+      "context_correct": true,
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "description": "Sửa lại câu hỏi trước",
+        "chat_history": [
+          "content='Làm hộ chiếu cần gì?' additional_kwargs={} response_metadata={}",
+          "content='Để làm hộ chiếu, bạn cần...' additional_kwargs={} response_metadata={}"
+        ],
+        "question": "Không phải, tôi muốn hỏi về CCCD",
+        "expected_intent": "QUERY",
+        "expected_keywords": [
+          "CCCD"
+        ]
+      },
+      "predicted_intent": "AMBIGUOUS",
+      "refined_query": "Làm hộ chiếu cần gì? Không phải, tôi muốn hỏi về CCCD",
+      "user_response": "Bạn muốn hỏi về làm hộ chiếu hay CCCD?",
+      "reasoning": "User is correcting themselves and expressing interest in a different topic. Need to confirm which topic the user wants.",
+      "intent_correct": false,
+      "context_correct": true,
+      "is_correct": false
+    },
+    {
+      "test_case": {
+        "description": "Hỏi tiếp về cùng chủ đề",
+        "chat_history": [
+          "content='Đăng ký xe máy như thế nào?' additional_kwargs={} response_metadata={}",
+          "content='Bạn cần mang hóa đơn mua xe, CMND đến phòng CSGT.' additional_kwargs={} response_metadata={}",
+          "content='Lệ phí bao nhiêu?' additional_kwargs={} response_metadata={}",
+          "content='Lệ phí đăng ký xe máy là 1.200.000 đồng.' additional_kwargs={} response_metadata={}"
+        ],
+        "question": "Còn biển số thì sao?",
+        "expected_intent": "QUERY",
+        "expected_keywords": [
+          "xe máy"
+        ]
+      },
+      "predicted_intent": "QUERY",
+      "refined_query": "lệ phí biển số xe máy là bao nhiêu?",
+      "user_response": "Lệ phí cấp biển số xe máy dao động từ 50.000 đến 4.000.000 đồng tùy theo khu vực.",
+      "reasoning": "User is asking about the fees for the license plate, based on the previous context of motorbike registration.",
+      "intent_correct": true,
+      "context_correct": true,
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "description": "Câu mơ hồ ngay cả có history không liên quan",
+        "chat_history": [
+          "content='Xin chào' additional_kwargs={} response_metadata={}",
+          "content='Chào bạn! Tôi có thể giúp gì?' additional_kwargs={} response_metadata={}"
+        ],
+        "question": "Làm thế nào?",
+        "expected_intent": "AMBIGUOUS",
+        "expected_keywords": []
+      },
+      "predicted_intent": "AMBIGUOUS",
+      "refined_query": "Làm thế nào?Làm thế nào?",
+      "user_response": "Bạn muốn biết về thủ tục hành chính nào? Ví dụ: đăng ký kết hôn, giấy khai sinh, đăng ký xe, v.v.",
+      "reasoning": "Incomplete question. The user needs to specify what they need help with.",
+      "intent_correct": true,
+      "context_correct": true,
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "description": "Chuyển sang chitchat sau khi hỏi thủ tục",
+        "chat_history": [
+          "content='Làm CCCD cần gì?' additional_kwargs={} response_metadata={}",
+          "content='Bạn cần CMND cũ, ảnh 3x4...' additional_kwargs={} response_metadata={}"
+        ],
+        "question": "Cảm ơn bạn",
+        "expected_intent": "CHITCHAT",
+        "expected_keywords": []
+      },
+      "predicted_intent": "CHITCHAT",
+      "refined_query": "Cảm ơn bạnCảm ơn bạn",
+      "user_response": "Không có gì.",
+      "reasoning": "User is expressing gratitude, which is considered chit-chat.",
+      "intent_correct": true,
+      "context_correct": true,
+      "is_correct": true
+    }
+  ]
+}

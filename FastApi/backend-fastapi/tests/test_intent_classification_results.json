@@ -1,0 +1,428 @@
+{
+  "timestamp": "2026-01-14T17:28:30.362162",
+  "total_tests": 35,
+  "correct": 34,
+  "accuracy": 97.14285714285714,
+  "results": [
+    {
+      "test_case": {
+        "question": "Làm CCCD cần giấy tờ gì?",
+        "expected_intent": "QUERY",
+        "description": "[QUERY] Hỏi về giấy tờ làm CCCD"
+      },
+      "predicted_intent": "QUERY",
+      "refined_query": "làm CCCD cần giấy tờ gì",
+      "user_response": "",
+      "reasoning": "The user is asking about the documents needed to apply for CCCD.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Thủ tục đăng ký kết hôn như thế nào?",
+        "expected_intent": "QUERY",
+        "description": "[QUERY] Hỏi về thủ tục kết hôn"
+      },
+      "predicted_intent": "QUERY",
+      "refined_query": "thủ tục đăng ký kết hôn",
+      "user_response": "",
+      "reasoning": "User asked about marriage registration procedure.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Lệ phí làm hộ chiếu bao nhiêu?",
+        "expected_intent": "QUERY",
+        "description": "[QUERY] Hỏi về lệ phí"
+      },
+      "predicted_intent": "QUERY",
+      "refined_query": "lệ phí làm hộ chiếu bao nhiêu?",
+      "user_response": "",
+      "reasoning": "User is asking about the fee for passport issuance.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Giờ làm việc của UBND phường?",
+        "expected_intent": "QUERY",
+        "description": "[QUERY] Hỏi giờ làm việc"
+      },
+      "predicted_intent": "QUERY",
+      "refined_query": "giờ làm việc của UBND phường",
+      "user_response": "Giờ làm việc hành chính của UBND phường thường là từ 8:00 đến 17:00 các ngày trong tuần, trừ thứ Bảy, Chủ Nhật và ngày lễ.",
+      "reasoning": "The user is asking for the working hours of the Ward People's Committee.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Tôi muốn đăng ký tạm trú",
+        "expected_intent": "QUERY",
+        "description": "[QUERY] Ý định làm thủ tục"
+      },
+      "predicted_intent": "QUERY",
+      "refined_query": "thủ tục đăng ký tạm trú",
+      "user_response": "",
+      "reasoning": "The user clearly states their intent to inquire about the temporary residence registration procedure.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Địa chỉ phòng công chứng ở đâu?",
+        "expected_intent": "QUERY",
+        "description": "[QUERY] Hỏi địa chỉ cụ thể"
+      },
+      "predicted_intent": "QUERY",
+      "refined_query": "địa chỉ phòng công chứng ở đâu?",
+      "user_response": "Tôi có thể giúp bạn tìm địa chỉ phòng công chứng. Bạn có thể cho tôi biết bạn muốn tìm ở khu vực nào không?",
+      "reasoning": "User is asking for the address of a notary office. The query is clear and complete.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Đăng ký xe máy mất bao lâu?",
+        "expected_intent": "QUERY",
+        "description": "[QUERY] Hỏi thời gian xử lý"
+      },
+      "predicted_intent": "QUERY",
+      "refined_query": "thời gian đăng ký xe máy",
+      "user_response": "Tôi sẽ tìm thông tin về thời gian đăng ký xe máy.",
+      "reasoning": "User is asking a question about motorbike registration.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Làm giấy khai sinh cho con cần những gì?",
+        "expected_intent": "QUERY",
+        "description": "[QUERY] Hỏi về giấy khai sinh"
+      },
+      "predicted_intent": "QUERY",
+      "refined_query": "Làm giấy khai sinh cho con cần những gì?",
+      "user_response": "null",
+      "reasoning": "User is asking what is needed to register a birth certificate for their child.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Có thể đăng ký kết hôn online không?",
+        "expected_intent": "QUERY",
+        "description": "[QUERY] Hỏi về online service"
+      },
+      "predicted_intent": "QUERY",
+      "refined_query": "có thể đăng ký kết hôn online không?",
+      "user_response": "Bạn có thể đăng ký kết hôn trực tuyến nếu đáp ứng đủ điều kiện và làm theo hướng dẫn trên Cổng dịch vụ công quốc gia hoặc trang web của cơ quan nhà nước có thẩm quyền.",
+      "reasoning": "User is asking a clear question about online marriage registration.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Cần bao nhiêu ảnh để làm CCCD?",
+        "expected_intent": "QUERY",
+        "description": "[QUERY] Hỏi chi tiết cụ thể"
+      },
+      "predicted_intent": "QUERY",
+      "refined_query": "cần bao nhiêu ảnh để làm CCCD",
+      "user_response": "Để làm CCCD, bạn cần 2 ảnh 3x4 cm.",
+      "reasoning": "User is asking a clear question about the number of photos needed for CCCD.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Xin chào",
+        "expected_intent": "CHITCHAT",
+        "description": "[CHITCHAT] Chào hỏi đơn giản"
+      },
+      "predicted_intent": "CHITCHAT",
+      "refined_query": "Xin chàoXin chào",
+      "user_response": "Chào bạn!",
+      "reasoning": "User greeted the chatbot.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Hello",
+        "expected_intent": "CHITCHAT",
+        "description": "[CHITCHAT] Chào bằng tiếng Anh"
+      },
+      "predicted_intent": "CHITCHAT",
+      "refined_query": "HelloHello",
+      "user_response": "Chào bạn!",
+      "reasoning": "The input is a greeting.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Bạn tên gì?",
+        "expected_intent": "CHITCHAT",
+        "description": "[CHITCHAT] Hỏi về bot"
+      },
+      "predicted_intent": "CHITCHAT",
+      "refined_query": "Bạn tên gì?Bạn tên gì?",
+      "user_response": "Tôi là một trợ lý ảo.",
+      "reasoning": "User is asking the bot's name, which is a form of chit-chat.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Hôm nay thời tiết đẹp nhỉ",
+        "expected_intent": "CHITCHAT",
+        "description": "[CHITCHAT] Nói về thời tiết"
+      },
+      "predicted_intent": "CHITCHAT",
+      "refined_query": "Hôm nay thời tiết đẹp nhỉHôm nay thời tiết đẹp nhỉ",
+      "user_response": "Đúng vậy, thời tiết hôm nay rất đẹp.",
+      "reasoning": "The user is commenting on the weather, which is considered chitchat.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Cảm ơn bạn",
+        "expected_intent": "CHITCHAT",
+        "description": "[CHITCHAT] Cảm ơn"
+      },
+      "predicted_intent": "CHITCHAT",
+      "refined_query": "Cảm ơn bạn",
+      "user_response": "Không có gì.",
+      "reasoning": "User expressed gratitude. This is a social interaction with no administrative intent.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Tạm biệt",
+        "expected_intent": "CHITCHAT",
+        "description": "[CHITCHAT] Chào tạm biệt"
+      },
+      "predicted_intent": "CHITCHAT",
+      "refined_query": "Tạm biệtTạm biệt",
+      "user_response": "Tạm biệt! Nếu bạn cần gì thêm, hãy quay lại nhé.",
+      "reasoning": "User said goodbye, indicating a farewell.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Chúc bạn một ngày tốt lành",
+        "expected_intent": "CHITCHAT",
+        "description": "[CHITCHAT] Lời chúc"
+      },
+      "predicted_intent": "CHITCHAT",
+      "refined_query": "Chúc bạn một ngày tốt lànhChúc bạn một ngày tốt lành",
+      "user_response": "Cảm ơn bạn! Chúc bạn một ngày tốt lành!",
+      "reasoning": "The user is sending a greeting.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Bạn có khỏe không?",
+        "expected_intent": "CHITCHAT",
+        "description": "[CHITCHAT] Hỏi thăm"
+      },
+      "predicted_intent": "CHITCHAT",
+      "refined_query": "Bạn có khỏe không?Bạn có khỏe không?",
+      "user_response": "Tôi khỏe, cảm ơn bạn. Bạn có cần giúp gì về thủ tục hành chính không?",
+      "reasoning": "The user is asking about the bot's well-being, which is a social interaction.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Rất vui được nói chuyện với bạn",
+        "expected_intent": "CHITCHAT",
+        "description": "[CHITCHAT] Cảm xúc tích cực"
+      },
+      "predicted_intent": "CHITCHAT",
+      "refined_query": "Rất vui được nói chuyện với bạnRất vui được nói chuyện với bạn",
+      "user_response": "Tôi cũng rất vui được trò chuyện với bạn.",
+      "reasoning": "User is expressing pleasure in chatting, which is a social greeting.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Bạn là ai?",
+        "expected_intent": "CHITCHAT",
+        "description": "[CHITCHAT] Hỏi về identity"
+      },
+      "predicted_intent": "CHITCHAT",
+      "refined_query": "Bạn là ai?",
+      "user_response": "Tôi là một chatbot dịch vụ công.",
+      "reasoning": "User is asking about the chatbot's identity, which is a chitchat topic.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Làm thế nào?",
+        "expected_intent": "AMBIGUOUS",
+        "description": "[AMBIGUOUS] Thiếu context hoàn toàn"
+      },
+      "predicted_intent": "AMBIGUOUS",
+      "refined_query": "Làm thế nào?",
+      "user_response": "Tôi có thể giúp gì cho bạn? Bạn muốn biết về thủ tục hành chính nào? Ví dụ: Đăng ký kết hôn, giấy khai sinh, đăng ký xe, CCCD, v.v.",
+      "reasoning": "Vague question. Needs more context.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Tôi cần",
+        "expected_intent": "AMBIGUOUS",
+        "description": "[AMBIGUOUS] Câu chưa hoàn chỉnh"
+      },
+      "predicted_intent": "AMBIGUOUS",
+      "refined_query": "Tôi cầnTôi cần",
+      "user_response": "Bạn cần gì? Tôi có thể giúp bạn về các thủ tục hành chính như: Đăng ký kết hôn, Đăng ký khai sinh, Đăng ký xe, Căn cước công dân, v.v.",
+      "reasoning": "Vague input. User needs to specify what they need.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Ở đâu?",
+        "expected_intent": "AMBIGUOUS",
+        "description": "[AMBIGUOUS] Thiếu chủ ngữ"
+      },
+      "predicted_intent": "AMBIGUOUS",
+      "refined_query": "Ở đâu?Ở đâu?",
+      "user_response": "Bạn muốn biết thông tin về thủ tục hành chính nào? Ví dụ: đăng ký kết hôn, đăng ký khai sinh, đăng ký xe, làm căn cước công dân, v.v.",
+      "reasoning": "The question 'Where? Where?' is too vague. User needs to specify what they are looking for or what procedure they are referring to.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Bao nhiêu?",
+        "expected_intent": "AMBIGUOUS",
+        "description": "[AMBIGUOUS] Thiếu đối tượng"
+      },
+      "predicted_intent": "AMBIGUOUS",
+      "refined_query": "Bao nhiêu?",
+      "user_response": "Bạn muốn hỏi về chi phí của thủ tục hành chính nào? Ví dụ: phí đăng ký xe máy, phí làm căn cước công dân, v.v.",
+      "reasoning": "Incomplete query. 'Bao nhiêu?' (How much?) requires context. User needs to specify what they are asking about (fees, taxes, etc.).",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Giúp tôi với",
+        "expected_intent": "AMBIGUOUS",
+        "description": "[AMBIGUOUS] Yêu cầu giúp đỡ chung chung"
+      },
+      "predicted_intent": "AMBIGUOUS",
+      "refined_query": "Giúp tôi vớiGiúp tôi với",
+      "user_response": "Tôi có thể giúp bạn về các thủ tục hành chính. Bạn muốn biết về điều gì? Ví dụ: Đăng ký kết hôn, Giấy khai sinh, Đăng ký xe, Chứng minh nhân dân, v.v.",
+      "reasoning": "Vague help request without specifying topic. User needs to clarify what they need help with.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Giúp tôi",
+        "expected_intent": "AMBIGUOUS",
+        "description": "[AMBIGUOUS] Yêu cầu giúp đỡ không cụ thể"
+      },
+      "predicted_intent": "AMBIGUOUS",
+      "refined_query": "Giúp tôi",
+      "user_response": "Tôi có thể giúp bạn về các thủ tục hành chính. Bạn muốn biết về điều gì? Ví dụ: Đăng ký kết hôn, Giấy khai sinh, Đăng ký xe, CCCD, v.v.",
+      "reasoning": "Vague help request without specifying topic. User needs to clarify what they need help with.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Có thể giúp không?",
+        "expected_intent": "AMBIGUOUS",
+        "description": "[AMBIGUOUS] Yêu cầu chung chung"
+      },
+      "predicted_intent": "AMBIGUOUS",
+      "refined_query": "Có thể giúp không?",
+      "user_response": "Tôi có thể giúp bạn về các thủ tục hành chính. Bạn muốn biết về điều gì? Ví dụ: Đăng ký kết hôn, Giấy khai sinh, Đăng ký xe, Chứng minh nhân dân, v.v.",
+      "reasoning": "Vague help request. User needs to clarify what they need help with.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Tôi cần giúp đỡ",
+        "expected_intent": "AMBIGUOUS",
+        "description": "[AMBIGUOUS] Cần giúp nhưng không nói về gì"
+      },
+      "predicted_intent": "AMBIGUOUS",
+      "refined_query": "Tôi cần giúp đỡ",
+      "user_response": "Tôi có thể giúp bạn về các thủ tục hành chính. Bạn muốn biết về điều gì? Ví dụ: Đăng ký kết hôn, Giấy khai sinh, Đăng ký xe, CMND, v.v.",
+      "reasoning": "Vague help request without specifying topic. User needs to clarify what they need help with.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Bạn có thể hỗ trợ tôi không?",
+        "expected_intent": "AMBIGUOUS",
+        "description": "[AMBIGUOUS] Yêu cầu hỗ trợ mơ hồ"
+      },
+      "predicted_intent": "AMBIGUOUS",
+      "refined_query": "Bạn có thể hỗ trợ tôi không?",
+      "user_response": "Tôi có thể giúp bạn về các thủ tục hành chính. Bạn muốn biết về điều gì? Ví dụ: Đăng ký kết hôn, Giấy khai sinh, Đăng ký xe, Căn cước công dân, v.v.",
+      "reasoning": "Vague help request without specifying topic. User needs to clarify what they need help with.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Đăng ký",
+        "expected_intent": "AMBIGUOUS",
+        "description": "[AMBIGUOUS] Chỉ có động từ, thiếu đối tượng"
+      },
+      "predicted_intent": "AMBIGUOUS",
+      "refined_query": "Đăng ký",
+      "user_response": "Bạn muốn đăng ký thủ tục nào? Tôi có thể giúp bạn: Đăng ký kết hôn, Đăng ký khai sinh, Đăng ký xe máy/ô tô, Đăng ký tạm trú hoặc Đăng ký kinh doanh.",
+      "reasoning": "Vague input. Missing object. Unclear what to register.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Làm",
+        "expected_intent": "AMBIGUOUS",
+        "description": "[AMBIGUOUS] Động từ đơn lẻ"
+      },
+      "predicted_intent": "AMBIGUOUS",
+      "refined_query": "LàmLàm",
+      "user_response": "Bạn muốn làm thủ tục gì? Tôi có thể giúp bạn về: Đăng ký khai sinh, Căn cước công dân (CCCD), Đăng ký kết hôn, Đăng ký tạm trú, Giấy phép xây dựng, Đăng ký kinh doanh, Cấp hộ chiếu, Đăng ký xe, Bằng lái xe, Sổ đỏ, Thẻ bảo hiểm y tế, Đăng ký khai tử, Xác nhận tình trạng hôn nhân, Lý lịch tư pháp, Chứng thực hợp đồng",
+      "reasoning": "Vague input. User needs to clarify what they want to do.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Khi nào?",
+        "expected_intent": "AMBIGUOUS",
+        "description": "[AMBIGUOUS] Hỏi thời gian nhưng thiếu context"
+      },
+      "predicted_intent": "AMBIGUOUS",
+      "refined_query": "Khi nào?Khi nào?",
+      "user_response": "Bạn muốn biết thông tin về thủ tục hành chính nào? Ví dụ: đăng ký kết hôn, khai sinh, đăng ký xe, v.v.",
+      "reasoning": "The question 'When?' is too vague. User needs to specify which procedure they're asking about.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Như thế nào?",
+        "expected_intent": "AMBIGUOUS",
+        "description": "[AMBIGUOUS] Hỏi cách thức nhưng thiếu chủ đề"
+      },
+      "predicted_intent": "CHITCHAT",
+      "refined_query": "Như thế nào?Như thế nào?",
+      "user_response": "Tôi khỏe, còn bạn thì sao?",
+      "reasoning": "The user input 'Như thế nào?Như thế nào?' is interpreted as general chitchat with no clear administrative intent.",
+      "is_correct": false
+    },
+    {
+      "test_case": {
+        "question": "Có được không?",
+        "expected_intent": "AMBIGUOUS",
+        "description": "[AMBIGUOUS] Hỏi khả năng nhưng thiếu đối tượng"
+      },
+      "predicted_intent": "AMBIGUOUS",
+      "refined_query": "Có được không?Có được không?",
+      "user_response": "Bạn muốn hỏi về thủ tục gì?",
+      "reasoning": "Vague question without context.",
+      "is_correct": true
+    },
+    {
+      "test_case": {
+        "question": "Tôi muốn",
+        "expected_intent": "AMBIGUOUS",
+        "description": "[AMBIGUOUS] Ý định nhưng chưa nói rõ"
+      },
+      "predicted_intent": "AMBIGUOUS",
+      "refined_query": "Tôi muốnTôi muốn",
+      "user_response": "Bạn muốn làm thủ tục gì? Tôi có thể giúp bạn về: Đăng ký kết hôn, Đăng ký khai sinh, Đăng ký xe, Đăng ký tạm trú, hoặc Đăng ký kinh doanh.",
+      "reasoning": "Incomplete sentence. The user needs to specify what they want.",
+      "is_correct": true
+    }
+  ]
+}

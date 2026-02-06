@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Hide MuxPlayer UI controls only (not video content) */
+mux-player {
+  --media-control-display: none !important;
+  --controls: none !important;
+}
+
+mux-player::part(center-play-button),
+mux-player::part(loading-indicator) {
+  display: none !important;
+}
